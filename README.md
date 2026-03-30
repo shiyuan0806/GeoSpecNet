@@ -48,7 +48,7 @@ Download the [PCN](https://gateway.infinitescript.com/s/ShapeNetCompletion) data
 # PCN
 __C.DATASETS.SHAPENET.PARTIAL_POINTS_PATH        = '/path/to/ShapeNet/%s/partial/%s/%s/%02d.pcd'
 __C.DATASETS.SHAPENET.COMPLETE_POINTS_PATH       = '/path/to/ShapeNet/%s/complete/%s/%s.pcd'
-
+```
 
 ### Evaluation
 ```
