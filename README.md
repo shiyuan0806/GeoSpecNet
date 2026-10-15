@@ -1,18 +1,18 @@
-# GeoSpecNet: Dual-Domain Geometry-Spectrum Learning for High-Fidelity Point Cloud Completion
+# Geometry-Spectrum Harmonic Encoding and Multi-Modal Anchoring for High-Fidelity 3D Point Cloud Completion
 
 This repository contains the PyTorch implementation of these papers:
 
-> [**GeoSpecNet: Dual-Domain Geometry-Spectrum Learning for High-Fidelity Point Cloud Completion**]           
+> [**Geometry-Spectrum Harmonic Encoding and Multi-Modal Anchoring for High-Fidelity 3D Point Cloud Completion**]           
 > [Yuan Shi](https://scholar.google.com/citations?user=-xk3kqsAAAAJ&hl=zh-CN)      
 
 ![example](5.png)
 
 ## Abstract
 
-> High-fidelity point cloud completion serves as a foundational prerequisite for granular 3D geometric reasoning. However, extant spatial-domain architectures are inherently impeded by spectral bias---a phenomenon where neural aggregators systematically attenuate high-frequency structural nuances. To transcend this limitation, we introduce GeoSpecNet, a principled dual-domain framework engineered to execute rigorous spectral-spatial disentanglement. Our approach orchestrates a Multi-Modal Feature Fusion (MVFF) module to anchor the global topology via spatial-visual priors, synergized with a Geometry-Spectrum Encoding (GSE) module that leverages localized Graph Fourier Transform (GFT) to explicitly amplify geometric signals typically lost in spatial-only pipelines. Empirical evaluations on the PCN benchmark demonstrate that GeoSpecNet establishes a new performance frontier, attaining a state-of-the-art F1-score of 0.901 while maintaining a remarkably low inference latency of 16.38~ms. These results verify that our dual-domain synergy effectively circumvents the low-pass filtering constraints inherent in standard Transformer aggregators, thereby achieving an optimal equilibrium between reconstruction fidelity and real-time efficiency. This frequency-aware paradigm provides a mathematically grounded solution for 3D perception, offering profound implications for robust autonomous navigation and high-precision robotic manipulation.
+>Learning expressive geometric representations from sparse, discrete observations requires reconciling macroscopic topological continuity with localized high-frequency surface variations. In geometric deep learning, prevailing Euclidean spatial aggregators are fundamentally constrained by an intrinsic low-pass filtering effect, which systematically contracts geometric energy and attenuates high-frequency manifold transients. Rather than relying on purely spatial heuristics, this paper establishes a principled spatial-spectral disentangled representation learning paradigm that formulates geometric recovery as a dual-domain harmonic synthesis problem, validated on the canonical inverse task of 3D point cloud completion. We instantiate this paradigm through the Multi-modal Anchored Geometry-Spectrum Network (MAGSNet). Theoretically, MAGSNet decouples geometric representations into two orthogonal subspaces: (1) an extrinsic cross-modal structural manifold that leverages omnidirectional depth projections to establish deterministic low-frequency topological bounds under severe line-of-sight ambiguity, and (2) an intrinsic localized harmonic spectrum bank that executes compact, low-rank Graph Fourier Transforms over dynamic sub-graphs to explicitly amplify attenuated high-order Laplacian eigenvalues. A frequency-adaptive variational gating mechanism is derived to arbitrate between dual-domain trajectories across continuous coordinate evolution. Extensive experiments on synthetic benchmarks (ShapeNet-55/34, PCN) and real-world LiDAR/RGB-D scans (KITTI, ScanNet, Matterport3D) demonstrate that MAGSNet establishes an optimal Pareto frontier, achieving a state-of-the-art Chamfer Distance of 5.87 and an F1-score of 0.876 on PCN with real-time latency (16.38~ms). Under extreme 75\% occlusion on ShapeNet-55, our framework reduces completion error by 26.3\%, validating superior zero-shot boundary recovery on intricate non-convex primitives. The code is available at \url{https://github.com/shiyuan0806/MAGSNet.git}.
 
 ## Pretrained Models
-We provide pretrained GeoSpecNet models on PCN [here](https://pan.baidu.com/s/16zr73LtElhhVPsNJuFiI6A?pwd=k7gt).
+We provide pretrained GeoSpecNet models on PCN [here].
 
 
 ## Get Started
